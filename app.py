@@ -4,7 +4,8 @@ import sqlite3
 from datetime import datetime
 
 # Configure Groq
-client = Groq(api_key="GROQ API KEY")
+api_key = st.secrets["GROQ_API_KEY"]
+client = Groq(api_key)
 
 
 # Database setup
